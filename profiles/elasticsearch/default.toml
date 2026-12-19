@@ -15,5 +15,5 @@ data_paths         = ["/var/lib/elasticsearch", "/usr/share/elasticsearch/data"]
 requires_privilege = "root"
 
 [observability]
-log_faces    = ["ComputeWorkload"]
-metric_faces = ["HostMetrics"]
+log_faces    = []
+metric_faces = []

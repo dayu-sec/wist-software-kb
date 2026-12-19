@@ -15,5 +15,5 @@ config_paths       = ["/opt/wparse", "/etc/wparse"]
 requires_privilege = "root"
 
 [observability]
-log_faces    = ["ComputeWorkload"]
-metric_faces = ["HostMetrics"]
+log_faces    = []
+metric_faces = []

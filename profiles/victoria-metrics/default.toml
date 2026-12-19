@@ -15,5 +15,5 @@ data_paths         = ["/victoria-metrics-data"]
 requires_privilege = "none"
 
 [observability]
-log_faces    = ["ComputeWorkload"]
-metric_faces = ["HostMetrics"]
+log_faces    = []
+metric_faces = []

@@ -17,4 +17,4 @@ requires_privilege = "root"
 
 [observability]
 log_faces    = ["DatabaseService"]
-metric_faces = ["HostMetrics"]
+metric_faces = ["DatabaseMetrics"]

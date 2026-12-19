@@ -17,5 +17,5 @@ config_paths       = ["/etc/nginx/nginx.conf", "/etc/nginx/conf.d", "/etc/nginx/
 requires_privilege = "root"
 
 [observability]
-log_faces    = ["ComputeWorkload"]
-metric_faces = ["HostMetrics"]
+log_faces    = ["NetworkService"]
+metric_faces = []

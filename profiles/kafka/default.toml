@@ -17,5 +17,5 @@ data_paths         = ["/var/lib/kafka", "/opt/kafka/data"]
 requires_privilege = "root"
 
 [observability]
-log_faces    = ["ComputeWorkload"]
-metric_faces = ["HostMetrics"]
+log_faces    = []
+metric_faces = ["MessageQueueMetrics"]

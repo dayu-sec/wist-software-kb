@@ -1,0 +1,19 @@
+product_id = "sha256:0b7f0e69cf2b7ef29bca03fe1c5de6f9"
+form       = "default"
+
+[version_probe]
+kind     = "package"
+fallback = { kind = "image_tag" }
+
+[runtime]
+bind_scope = "public"
+
+[governance]
+upgrade_mode       = "rolling"
+config_paths       = ["/opt/apache-doris/fe/conf", "/opt/apache-doris/be/conf"]
+data_paths         = ["/opt/apache-doris"]
+requires_privilege = "root"
+
+[observability]
+log_faces    = ["DatabaseService"]
+metric_faces = ["DatabaseMetrics"]

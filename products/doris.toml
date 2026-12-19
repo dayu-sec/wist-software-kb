@@ -1,0 +1,44 @@
+# Apache Doris
+#
+# 发行形态：tarball / 容器，没有通用发行版包；版本从镜像 tag 或 BE/FE 版本文件拿。
+product_id      = "sha256:0b7f0e69cf2b7ef29bca03fe1c5de6f9"
+canonical_id    = "apache/doris"
+canonical_name  = "doris"
+vendor          = "Apache Software Foundation"
+package_type    = "generic"
+homepage        = "https://doris.apache.org/"
+lifecycle_state = "supported"
+categories      = ["database"]
+kind            = "daemon"
+default_ports   = [9030, 8030]
+
+provenance      = "vendor-doc"
+source_url      = "https://doris.apache.org/docs/"
+unverified      = ["recognize.path", "recognize.unit", "recognize.container"]
+aliases = ["Apache Doris", "doris"]
+
+external_ids = [
+  { kind = "purl", value = "pkg:generic/apache/doris" },
+  { kind = "purl", value = "pkg:oci/apache/doris" },
+  { kind = "cpe", value = "cpe:2.3:a:apache:doris" },
+]
+
+[[recognize]]
+kind     = "path"
+values   = ["/opt/apache-doris/fe/bin/start_fe.sh", "/opt/apache-doris/be/bin/start_be.sh"]
+strength = "strong"
+
+[[recognize]]
+kind     = "image"
+values   = ["apache/doris", "apache/doris-fe", "apache/doris-be"]
+strength = "medium"
+
+[[recognize]]
+kind     = "unit"
+values   = ["doris-fe.service", "doris-be.service"]
+strength = "medium"
+
+[[recognize]]
+kind     = "container"
+values   = ["doris-fe", "doris-be"]
+strength = "weak"
