@@ -3,6 +3,20 @@
 本文件记录 `wist-software-kb` 的所有重要变更。格式遵循 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)，
 版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.2.0] - 2026-12-19
+
+**部署画像的采集面校准：从占位值改为真实日志/指标面，并新增 Apache Doris。**
+
+### 变更
+
+- 各产品 profile 的 `observability.log_faces` / `metric_faces` 按服务实际采集面校准：
+  数据库类 → `DatabaseService` / `DatabaseMetrics`，Kafka → `MessageQueueMetrics`，
+  容器化组件 → `ContainerWorkload` / `ContainerMetrics`，无采集面置空。
+
+### 新增
+
+- 新增 Apache Doris 产品定义与 default 部署画像（`DatabaseService` / `DatabaseMetrics`）。
+
 ## [0.1.0] - 2026-11-07
 
 首版骨架。**内容很少，纪律先立住** —— 后面 bulk 层接入 OSV / NVD 时靠的就是这些约束。
