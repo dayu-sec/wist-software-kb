@@ -172,7 +172,7 @@ rm -f "${TARBALL}" "${TARBALL}.sha256" "${TARBALL}.sig"
 # 否则 tar/gzip 会写入“什么时候拷贝的”、目录遍历顺序和当前时间 ——
 # 同一份内容两次打包 sha256 就不同，签名也跟着变。
 find "${STAGE}" -exec touch -h -t 198001010000 {} +
-( cd "${STAGE}" && find "${PACKAGE}" | LC_ALL=C sort | tar -cf - -T - --no-recursion | gzip -n ) >"${TARBALL}"
+( cd "${STAGE}" && find "${PACKAGE}" | LC_ALL=C sort | tar --no-recursion -cf - -T - | gzip -n ) >"${TARBALL}"
 
 SHA="$(sha256_of "${TARBALL}")"
 printf '%s  %s\n' "${SHA}" "$(basename "${TARBALL}")" >"${TARBALL}.sha256"
