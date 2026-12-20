@@ -3,6 +3,15 @@
 本文件记录 `wist-software-kb` 的所有重要变更。格式遵循 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)，
 版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.2.1] - 2026-12-20
+
+**同步采集面清理：nginx 不再映射已删除的 `NetworkService` 面。**
+
+### 变更
+
+- `profiles/nginx/default.toml` 的 `observability.log_faces` 置空（`NetworkService` 面删除后，
+  nginx 暂无服务日志面）。
+
 ## [0.2.0] - 2026-12-19
 
 **部署画像的采集面校准：从占位值改为真实日志/指标面，并新增 Apache Doris。**

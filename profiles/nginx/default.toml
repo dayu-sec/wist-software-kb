@@ -17,5 +17,6 @@ config_paths       = ["/etc/nginx/nginx.conf", "/etc/nginx/conf.d", "/etc/nginx/
 requires_privilege = "root"
 
 [observability]
-log_faces    = ["NetworkService"]
+# 原 `NetworkService` 面已删除（2026-12-20 面清理）；nginx 暂无服务日志面。
+log_faces    = []
 metric_faces = []
